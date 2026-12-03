@@ -1,0 +1,46 @@
+PUERTO RICO GENERATION - DAILY SUMMARY
+Date ............ Thursday, December 3, 2026 (Puerto Rico time, UTC-4)
+Status .......... In progress (updated 2026-12-03 00:15 AST)
+Coverage ........ 0.3 h of feed checks (1 checks), 3 five-minute readings
+
+DEMAND (PREPA total generation at each check)
+  Maximum ....... 2,286 MW at 00:14
+  Minimum ....... 2,286 MW at 00:14
+  Average ....... 2,286 MW
+  PREPA peak .... 2,308 MW (as reported by PREPA)
+
+GENERATION (5-minute readings, dataGraph.js)
+  Maximum ....... 2,296.9 MW at 00:04
+  Minimum ....... 2,285.9 MW at 00:14
+  Average ....... 2,291 MW
+  Energy ........ 573 MWh
+
+FREQUENCY (5-minute readings)
+  Maximum ....... 60.00 Hz
+  Minimum ....... 60.00 Hz
+  Average ....... 60.000 Hz
+  In Normal band  100.0 %   Excursions: 0
+
+FUEL USE (share of energy, time-weighted from unit outputs)
+  LNG ............      302 MWh   51.8 %
+  Bunker C .......      124 MWh   21.3 %
+  Diesel (ULSD) ..       42 MWh   7.2 %
+  Coal ...........      112 MWh   19.2 %
+  Wind ...........        1 MWh   0.2 %
+  Hydro ..........        1 MWh   0.2 %
+  Landfill gas ...        1 MWh   0.2 %
+  Majority fuel . LNG
+
+COST (dispatch cost: MW x each unit's reported cost)
+  Total cost of the day ... $102,026 over 0.3 h  (full-day estimate $9,794,496)
+  Average cost ............ $0.1747 per kWh
+
+RAMPS (change in generation over 60 minutes, 5-minute readings)
+  Max ramp up ... n/a
+  Max ramp down . n/a
+  Demand swing .. 0 MW (max minus min)
+
+UNIT EVENTS (units that went off or came on)
+  Went off: 0   Came on: 0
+
+Sources: PREPA operational data (dataSource.js, dataGraph.js). Generated automatically by the GitHub Action.
