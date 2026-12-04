@@ -1,19 +1,19 @@
 PUERTO RICO GENERATION - DAILY SUMMARY
 Date ............ Friday, December 4, 2026 (Puerto Rico time, UTC-4)
-Status .......... In progress (updated 2026-12-04 01:00 AST)
-Coverage ........ 1.0 h of feed checks (5 checks), 12 five-minute readings
+Status .......... In progress (updated 2026-12-04 01:15 AST)
+Coverage ........ 1.2 h of feed checks (6 checks), 15 five-minute readings
 
 DEMAND (PREPA total generation at each check)
   Maximum ....... 2,258 MW at 00:12
-  Minimum ....... 2,181 MW at 00:58
-  Average ....... 2,218 MW
+  Minimum ....... 2,162 MW at 01:12
+  Average ....... 2,208 MW
   PREPA peak .... 2,276 MW (as reported by PREPA)
 
 GENERATION (5-minute readings, dataGraph.js)
-  Maximum ....... 2,271.6 MW at 00:03
-  Minimum ....... 2,180.9 MW at 00:58
-  Average ....... 2,222 MW
-  Energy ........ 2,222 MWh
+  Maximum ....... 2,270.4 MW at 00:02
+  Minimum ....... 2,162.1 MW at 01:12
+  Average ....... 2,212 MW
+  Energy ........ 2,764 MWh
 
 FREQUENCY (5-minute readings)
   Maximum ....... 60.00 Hz
@@ -22,30 +22,31 @@ FREQUENCY (5-minute readings)
   In Normal band  100.0 %   Excursions: 0
 
 FUEL USE (share of energy, time-weighted from unit outputs)
-  LNG ............    1,110 MWh   48.9 %
-  Bunker C .......      549 MWh   24.2 %
-  Diesel (ULSD) ..      144 MWh   6.3 %
-  Coal ...........      446 MWh   19.6 %
-  Wind ...........       17 MWh   0.7 %
-  Hydro ..........        3 MWh   0.1 %
+  LNG ............    1,365 MWh   49.2 %
+  Bunker C .......      674 MWh   24.3 %
+  Diesel (ULSD) ..      163 MWh   5.9 %
+  Coal ...........      550 MWh   19.8 %
+  Wind ...........       20 MWh   0.7 %
+  Hydro ..........        4 MWh   0.1 %
   Landfill gas ...        1 MWh   0.0 %
   Majority fuel . LNG
 
 COST (dispatch cost: MW x each unit's reported cost)
-  Total cost of the day ... $369,224 over 1.0 h  (full-day estimate $8,785,717)
-  Average cost ............ $0.1626 per kWh
+  Total cost of the day ... $448,059 over 1.2 h  (full-day estimate $8,658,535)
+  Average cost ............ $0.1613 per kWh
 
 RAMPS (change in generation over 60 minutes, 5-minute readings)
-  Max ramp up ... n/a
-  Max ramp down . n/a
-  Demand swing .. 77 MW (max minus min)
+  Max ramp up ... +-90 MW/h at 01:12
+  Max ramp down . -102 MW/h at 01:02
+  Demand swing .. 96 MW (max minus min)
 
 UNIT EVENTS (units that went off or came on)
-  Went off: 5   Came on: 0
+  Went off: 6   Came on: 0
   00:12  OFF  San Juan CC / CTG 5  4.9 -> 0.0 MW
   00:42  OFF  Aguirre CC 1 / Gas 1  18.4 -> 0.2 MW
   00:42  OFF  Aguirre CC 2 / Gas 2  24.3 -> 0.1 MW
   00:58  OFF  GT stations (peakers) / Palo Seco  15.9 -> 0.6 MW
   00:58  OFF  Palo Seco GT/CT / GT1  15.4 -> 0.2 MW
+  01:12  OFF  Palo Seco GT/CT / CT Block 1  5.1 -> 0.8 MW
 
 Sources: PREPA operational data (dataSource.js, dataGraph.js). Generated automatically by the GitHub Action.
