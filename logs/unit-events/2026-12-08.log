@@ -1,3 +1,6 @@
 # Unit event log, 2026-12-08 (Puerto Rico time, UTC-4)
 # Units going off and coming on. A unit counts as off below 1 MW. Times are when the change was first seen; it happened after the previous check.
 2026-12-08 00:14 AST  UNIT OFF  Aguirre CC 2 / Gas 2                    30.9 MW ->     0.9 MW  (Genera PR, ULSD (diesel); previous check 23:58)
+2026-12-08 01:28 AST  UNIT OFF  GT stations (peakers) / Palo Seco        4.3 MW ->     0.9 MW  (Genera PR, ULSD (diesel); previous check 01:14)
+2026-12-08 01:28 AST  UNIT OFF  Palo Seco GT/CT / CT Block 1             4.2 MW ->     0.8 MW  (Genera PR, ULSD (diesel); previous check 01:14)
+2026-12-08 01:28 AST  UNIT OFF  Palo Seco GT/CT / GT1                    3.8 MW ->     0.4 MW  (Genera PR, ULSD (diesel); previous check 01:14)
