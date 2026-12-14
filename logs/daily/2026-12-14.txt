@@ -1,45 +1,45 @@
 PUERTO RICO GENERATION - DAILY SUMMARY
 Date ............ Monday, December 14, 2026 (Puerto Rico time, UTC-4)
-Status .......... In progress (updated 2026-12-14 15:30 AST)
-Coverage ........ 15.5 h of feed checks (63 checks), 186 five-minute readings
+Status .......... In progress (updated 2026-12-14 15:45 AST)
+Coverage ........ 15.7 h of feed checks (64 checks), 189 five-minute readings
 
 DEMAND (PREPA total generation at each check)
-  Maximum ....... 2,147 MW at 00:10
+  Maximum ....... 2,169 MW at 15:39
   Minimum ....... 1,859 MW at 11:39
-  Average ....... 2,007 MW
-  PREPA peak .... 2,157 MW (as reported by PREPA)
+  Average ....... 2,010 MW
+  PREPA peak .... 2,177 MW (as reported by PREPA)
 
 GENERATION (5-minute readings, dataGraph.js)
-  Maximum ....... 2,149.8 MW at 00:04
-  Minimum ....... 1,856.8 MW at 11:39
-  Average ....... 2,007 MW
-  Energy ........ 31,115 MWh
+  Maximum ....... 2,199.4 MW at 15:43
+  Minimum ....... 1,856.6 MW at 11:38
+  Average ....... 2,011 MW
+  Energy ........ 31,666 MWh
 
 FREQUENCY (5-minute readings)
   Maximum ....... 60.20 Hz
   Minimum ....... 59.80 Hz
-  Average ....... 59.995 Hz
+  Average ....... 59.991 Hz
   In Normal band  100.0 %   Excursions: 0
 
 FUEL USE (share of energy, time-weighted from unit outputs)
-  LNG ............   14,167 MWh   44.5 %
-  Bunker C .......    5,860 MWh   18.4 %
-  Diesel (ULSD) ..    4,257 MWh   13.4 %
-  Coal ...........    6,732 MWh   21.1 %
-  Solar ..........      490 MWh   1.5 %
-  Wind ...........      285 MWh   0.9 %
+  LNG ............   14,378 MWh   44.5 %
+  Bunker C .......    5,949 MWh   18.4 %
+  Diesel (ULSD) ..    4,334 MWh   13.4 %
+  Coal ...........    6,828 MWh   21.1 %
+  Solar ..........      500 MWh   1.5 %
+  Wind ...........      288 MWh   0.9 %
   Hydro ..........       17 MWh   0.1 %
   Landfill gas ...       31 MWh   0.1 %
   Majority fuel . LNG
 
 COST (dispatch cost: MW x each unit's reported cost)
-  Total cost of the day ... $5,307,856 over 15.5 h  (full-day estimate $8,214,346)
-  Average cost ............ $0.1667 per kWh
+  Total cost of the day ... $5,391,827 over 15.7 h  (full-day estimate $8,227,290)
+  Average cost ............ $0.1668 per kWh
 
 RAMPS (change in generation over 60 minutes, 5-minute readings)
-  Max ramp up ... +153 MW/h at 15:29
-  Max ramp down . -115 MW/h at 09:29
-  Demand swing .. 288 MW (max minus min)
+  Max ramp up ... +185 MW/h at 15:33
+  Max ramp down . -115 MW/h at 09:38
+  Demand swing .. 310 MW (max minus min)
 
 UNIT EVENTS (units that went off or came on)
   Went off: 11   Came on: 16
