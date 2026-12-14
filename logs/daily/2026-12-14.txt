@@ -1,43 +1,43 @@
 PUERTO RICO GENERATION - DAILY SUMMARY
 Date ............ Monday, December 14, 2026 (Puerto Rico time, UTC-4)
-Status .......... In progress (updated 2026-12-14 02:15 AST)
-Coverage ........ 2.3 h of feed checks (10 checks), 27 five-minute readings
+Status .......... In progress (updated 2026-12-14 02:30 AST)
+Coverage ........ 2.5 h of feed checks (11 checks), 31 five-minute readings
 
 DEMAND (PREPA total generation at each check)
   Maximum ....... 2,147 MW at 00:10
-  Minimum ....... 2,004 MW at 02:12
-  Average ....... 2,069 MW
+  Minimum ....... 1,988 MW at 02:26
+  Average ....... 2,062 MW
   PREPA peak .... 2,157 MW (as reported by PREPA)
 
 GENERATION (5-minute readings, dataGraph.js)
-  Maximum ....... 2,153.6 MW at 00:03
-  Minimum ....... 2,002.4 MW at 02:13
-  Average ....... 2,070 MW
-  Energy ........ 4,657 MWh
+  Maximum ....... 2,155.4 MW at 00:00
+  Minimum ....... 1,987.9 MW at 02:30
+  Average ....... 2,064 MW
+  Energy ........ 5,332 MWh
 
 FREQUENCY (5-minute readings)
-  Maximum ....... 60.10 Hz
-  Minimum ....... 60.00 Hz
-  Average ....... 60.004 Hz
+  Maximum ....... 60.00 Hz
+  Minimum ....... 59.90 Hz
+  Average ....... 59.984 Hz
   In Normal band  100.0 %   Excursions: 0
 
 FUEL USE (share of energy, time-weighted from unit outputs)
-  LNG ............    2,180 MWh   44.6 %
-  Bunker C .......      890 MWh   18.2 %
-  Diesel (ULSD) ..      777 MWh   15.9 %
-  Coal ...........      994 MWh   20.3 %
-  Wind ...........       46 MWh   0.9 %
+  LNG ............    2,390 MWh   44.5 %
+  Bunker C .......      975 MWh   18.2 %
+  Diesel (ULSD) ..      852 MWh   15.9 %
+  Coal ...........    1,094 MWh   20.4 %
+  Wind ...........       50 MWh   0.9 %
   Landfill gas ...        5 MWh   0.1 %
   Majority fuel . LNG
 
 COST (dispatch cost: MW x each unit's reported cost)
-  Total cost of the day ... $836,456 over 2.3 h  (full-day estimate $8,769,539)
+  Total cost of the day ... $917,677 over 2.5 h  (full-day estimate $8,738,814)
   Average cost ............ $0.1710 per kWh
 
 RAMPS (change in generation over 60 minutes, 5-minute readings)
-  Max ramp up ... +-59 MW/h at 02:13
-  Max ramp down . -82 MW/h at 01:03
-  Demand swing .. 143 MW (max minus min)
+  Max ramp up ... +-54 MW/h at 02:20
+  Max ramp down . -84 MW/h at 01:20
+  Demand swing .. 159 MW (max minus min)
 
 UNIT EVENTS (units that went off or came on)
   Went off: 1   Came on: 0
