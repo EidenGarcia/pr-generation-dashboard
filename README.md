@@ -1,5 +1,7 @@
 # Puerto Rico generation dashboard
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=puerto-rico-power-plants)
+
 A static web page, hosted free on GitHub Pages. It reads PREPA’s feeds **directly from the visitor’s browser every 5 minutes** (with a **Refresh now** button), and a GitHub Action checks them **every 15 minutes** to keep the 24-hour outage log, the daily summary text logs, frequency excursions and portal health even when nobody has the page open. No server, no database, no API keys.
 
 **History is kept two ways, so charts build up instead of starting over:**
