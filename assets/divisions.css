@@ -268,3 +268,40 @@ body { background: var(--paper); }
   .hi-dl { grid-template-columns: 1fr; }
   .hi-dec { grid-template-columns: 3.2rem minmax(0, 1fr) 4.6rem; gap: 8px; }
 }
+
+/* ---------- PR Generation brand ---------- */
+:root { --star: #f79009; }
+/* Banner: logo, tagline in English and Spanish, and the map of Puerto Rico */
+.sh-top::before { content: none; }
+.site-header { background: #0b1f3a; }
+.sh-top .sh-inner { flex-wrap: nowrap; gap: 24px 40px; padding-top: 20px; padding-bottom: 20px; }
+.sh-main { min-width: 0; }
+.sh-brand { display: inline-flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; border-radius: 6px; }
+.sh-brand img { height: 40px; width: auto; }
+.sh-brand h1 { margin: 0; color: #fff; font-size: 1.5rem; font-weight: 700; letter-spacing: -0.03em; line-height: 1.2; }
+.sh-tag { margin: 12px 0 0; font-size: clamp(1.4rem, 2.7vw, 2.1rem); font-weight: 700; letter-spacing: -0.03em; line-height: 1.18; color: #fff; }
+.sh-tag.es { margin-top: 0; color: #8fc2ff; }
+.sh-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-top: 14px; }
+.sh-meta p { margin: 0; font-size: 0.8125rem; color: rgba(255,255,255,.8); }
+.site-header .portal, .site-header .supply-chip { background: rgba(255,255,255,.08); backdrop-filter: none; }
+.sh-map { flex: 0 1 500px; width: 38%; min-width: 0; height: auto; }
+.div-tabs a[aria-current="page"] { border-bottom-color: var(--star); }
+.home-hero p.hh-kicker { color: #a9cfff; font-size: 1rem; letter-spacing: -0.005em; text-transform: none; }
+/* Footer */
+.sf-cols { grid-template-columns: minmax(0, 1.7fr) minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1fr); }
+.sf-logo { display: inline-block; line-height: 0; margin: 0 0 14px -4px; }
+.sf-logo img { height: 41px; width: auto; }
+.sf-about .sf-tag { margin: 0 0 8px; font-size: 1rem; font-weight: 600; color: #a9cfff; }
+.site-footer h3 { font-size: 0.9375rem; text-transform: none; letter-spacing: 0; }
+.sf-connect li { margin-bottom: 14px; }
+.sf-connect span { display: block; font-size: 0.8125rem; color: rgba(255,255,255,.65); }
+.sf-connect a { font-size: 1rem; font-weight: 600; color: #fff; overflow-wrap: anywhere; }
+.site-header a:focus-visible, .site-footer a:focus-visible { outline: 2px solid #6fb1ff; outline-offset: 3px; }
+@media (max-width: 1000px) { .sf-cols { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 720px) {
+  .sf-cols { grid-template-columns: 1fr; }
+  .sh-top .sh-inner { padding-top: 14px; padding-bottom: 14px; }
+  .sh-brand img { height: 34px; }
+  .sh-brand h1 { font-size: 1.25rem; }
+  .sh-map { position: absolute; top: 16px; right: 16px; width: 116px; }
+}

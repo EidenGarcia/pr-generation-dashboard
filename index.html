@@ -3,26 +3,43 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Puerto Rico generation — live</title>
-<meta name="description" content="Live generation, frequency, forecast, unit events and portal health for Puerto Rico’s power plants, updated hourly from PREPA’s operational feeds.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚡%3C/text%3E%3C/svg%3E">
+<title>PR Generation | Puerto Rico's power grid, live</title>
+<meta name="description" content="See the grid. Know the cost. PR Generation is an independent, free source that explains Puerto Rico's power plants, the cost of electricity and the reliability of the grid, with live public data.">
+<meta name="theme-color" content="#0b1f3a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="PR Generation">
+<meta property="og:title" content="PR Generation | Puerto Rico's power grid, live">
+<meta property="og:description" content="See the grid. Know the cost. An independent, free source to understand Puerto Rico's power grid.">
+<meta property="og:url" content="https://pr-generation.com/">
+<meta property="og:image" content="https://pr-generation.com/assets/brand/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/brand/favicon.svg" type="image/svg+xml">
+<link rel="alternate icon" href="assets/brand/favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/theme.css?v=20261124">
 <link rel="stylesheet" href="assets/live.css?v=20261124">
-<link rel="stylesheet" href="assets/divisions.css?v=20261125f">
+<link rel="stylesheet" href="assets/divisions.css?v=20261225b">
 </head>
 <body>
 <header class="site-header">
   <div class="sh-top"><div class="sh-inner">
-    <div class="brand"><div class="sh-text">
-      <h1>Puerto Rico generation, live</h1>
-      <p id="feed-line">Reading PREPA’s operational feed…</p>
-    </div></div>
-    <div class="sh-status">
-    <span class="supply-chip" id="supply-chip">Supply</span>
-    <span class="portal" id="portal-pill" title="Health of PREPA’s operational data portal"><span class="lamp"></span><span id="portal-text">Checking portal</span></span>
+    <div class="sh-main">
+      <a class="sh-brand" href="#home"><img src="assets/brand/mark-on-navy.svg" width="47" height="50" alt=""><h1>PR Generation</h1></a>
+      <p class="sh-tag">See the grid. Know the cost.</p>
+      <p class="sh-tag es" lang="es">Mira la red. Conoce el costo.</p>
+      <div class="sh-meta">
+        <p id="feed-line">Reading PREPA’s operational feed…</p>
+        <div class="sh-status">
+        <span class="supply-chip" id="supply-chip">Supply</span>
+        <span class="portal" id="portal-pill" title="Health of PREPA’s operational data portal"><span class="lamp"></span><span id="portal-text">Checking portal</span></span>
+        </div>
+      </div>
     </div>
+    <img class="sh-map" src="assets/brand/pr-map.svg" width="568" height="184" alt="Map of Puerto Rico with a star over San Juan">
   </div></div>
 </header>
 <nav class="site-nav" aria-label="Main"><div class="sh-inner"><div class="div-tabs" id="div-tabs"><a href="#home" data-tab="home">Home</a><a href="#now" data-tab="now">Right Now</a><a href="#plants" data-tab="plants">Plants</a><a href="#history" data-tab="history">History</a><a href="#price" data-tab="price">Price per kWh</a><a href="#trends" data-tab="trends">Generation</a><a href="#reliability" data-tab="reliability">Reliability</a><a href="#frequency" data-tab="frequency">Frequency</a><a href="#cost" data-tab="cost">Cost &amp; Dispatch</a><a href="#records" data-tab="records">Records</a><a href="#glossary" data-tab="glossary">Glossary</a><a href="#about" data-tab="about">About</a></div></div></nav>
@@ -45,7 +62,7 @@
   <section class="division intro" id="div-home" data-div="home" aria-labelledby="intro-h">
     <div class="home-hero">
       <div class="hh-text">
-        <p class="hh-kicker">Puerto Rico electric system · Public data</p>
+        <p class="hh-kicker">Puerto Rico electric system, public data</p>
         <h2 id="intro-h">Live generation, cost and reliability for Puerto Rico's power grid</h2>
         <p>An independent dashboard built on PREPA's public operational feeds. It tracks every plant and unit on the island, what the power costs, and how close the grid runs to its limits, updated every few minutes.</p>
         <div class="hh-actions"><a class="hh-btn primary" href="#now">View live status</a><a class="hh-btn" href="#price">Check your price per kWh</a></div>
@@ -846,7 +863,8 @@
 <footer class="site-footer">
   <div class="sh-inner">
     <div class="sf-cols">
-      <div class="sf-about"><p class="sf-brand">Puerto Rico generation, live</p><p>An independent view of Puerto Rico's power generation built from PREPA's public operational data. Not an official PREPA, Genera PR, LUMA or Energy Bureau product.</p></div>
+      <div class="sf-about"><a class="sf-logo" href="#home"><img src="assets/brand/logo-on-navy.svg" width="228" height="41" alt="PR Generation"></a><p class="sf-tag">See the grid. Know the cost.</p><p>A free, independent source to help people understand Puerto Rico's power grid. Built from PREPA's public operational data. Not an official product of PREPA, Genera PR, LUMA or the Energy Bureau.</p></div>
+      <div class="sf-connect"><h3>Connect</h3><ul><li><span>Email</span><a href="mailto:info@pr-generation.com">info@pr-generation.com</a></li><li id="sf-linkedin" hidden><span>LinkedIn</span><a target="_blank" rel="noopener">PR Generation</a></li><li id="sf-instagram" hidden><span>Instagram</span><a target="_blank" rel="noopener"></a></li></ul></div>
       <div><h3>Sections</h3><ul><li><a href="#home">Home</a></li><li><a href="#now">Right now</a></li><li><a href="#plants">Plants and units</a></li><li><a href="#history">Plant history</a></li><li><a href="#price">Your price per kWh</a></li><li><a href="#trends">Generation trends</a></li><li><a href="#reliability">Reliability</a></li><li><a href="#frequency">Grid frequency</a></li><li><a href="#cost">Cost and dispatch</a></li><li><a href="#records">Records and data health</a></li></ul></div>
       <div><h3>Help and data</h3><ul><li><a href="#glossary">Glossary</a></li><li><a href="#about">About this site</a></li><li><a href="https://operationdata.prepa.pr.gov/dataSource.js" rel="noopener">PREPA dataSource.js</a></li><li><a href="https://operationdata.prepa.pr.gov/dataGraph.js" rel="noopener">PREPA dataGraph.js</a></li><li><a href="logs/daily_summary.csv">Daily summary (CSV)</a></li></ul></div>
     </div>
@@ -855,6 +873,7 @@
     </div>
   </div>
 </footer>
+<script src="assets/social-links.js?v=1"></script>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="assets/core.js?v=20261124"></script>
