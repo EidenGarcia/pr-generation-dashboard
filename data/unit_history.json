@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-25",
- "note": "Public record of when each generating plant and unit entered commercial service, with capacity, ownership and funding. Edit freely; 'live' lists the dashboard unit ids used to show current output.",
+ "updated": "2026-12-26",
+ "note": "Public record of when each generating plant and unit entered commercial service, with capacity, ownership and funding. Edit freely; 'live' lists the dashboard unit ids used to show current output. 'out' lists capacity that left service and did not return: mw, year used in the running total, label shown, reason and sources. To subtract a unit later, add an 'out' entry; if it comes back, remove the entry.",
  "sources": {
   "sl_sj": {
    "title": "Sargent & Lundy, San Juan Power Plant independent engineering report (draft, Nov 2020), filed with the PR Energy Bureau",
@@ -93,6 +93,114 @@
   "crs": {
    "title": "Congressional Research Service R49489, PREPA: History and Finances (Oct 2026)",
    "url": "https://www.everycrsreport.com/reports/R49489.html"
+  },
+  "epa_sj": {
+   "title": "US EPA, fact sheet for the San Juan plant discharge permit (2018)",
+   "url": "https://www.epa.gov/sites/default/files/2018-04/documents/san_juan_fs_-_draft_3.23.18_0.pdf"
+  },
+  "ce_2009": {
+   "title": "PREPA consulting engineers annual report, fiscal year 2009",
+   "url": "https://buho77.wordpress.com/wp-content/uploads/2010/10/prepa-report.pdf"
+  },
+  "ce_2013": {
+   "title": "PREPA consulting engineers annual report, fiscal year 2013, filed with the PR Energy Commission",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2016/07/3.02D-Consulting-Engineers-Report.pdf"
+  },
+  "bv_hydro": {
+   "title": "Black & Veatch, PREPA hydroelectric plants assessment (2021), PR Energy Bureau",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2021/08/20210729-MI20210012-Motion-in-Compliance1.pdf"
+  },
+  "luma_2026": {
+   "title": "LUMA, updated position on temporary generation with 2026 fleet table (Sep 2026), PR Energy Bureau",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/09/20260904-MI20240005-Motion-Submitting-LUMAs-Updated-Position-Regarding-Temporary-Generation.pdf"
+  },
+  "vb_2024": {
+   "title": "Genera PR, final decommissioning plan for Vega Baja (Aug 2024), PR Energy Bureau",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2024/08/20240822-MI20240003-Motion-to-Submit-Final-Decommissioning-Plan-in-Compliance-with-Resolution-and-Order-dated-June-27-2024.pdf"
+  },
+  "ya_2026": {
+   "title": "Genera PR, Yabucoa decommissioning plan (Jul 2026), PR Energy Bureau",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/07/20260701-MI20210002-Motion-to-Submit-Yabucoa-Decommissioning-Plan-Pursuant-to-Article-16-of-the-Puerto-Rico-Thermal-Generation-Facilities-Operation-and-Maintenance-Agreement.pdf"
+  },
+  "gen_aug26": {
+   "title": "Monthly collaborative report on generation (Aug 2026), PR Energy Bureau",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2026/09/20260827-MI20240005-Motion-to-Submit-August-2026-Monthly-Collaborative-Report-in-Compliance-with-Resolutions-and-Orders-of-March-2028-2025-and-February-18-2026-and-Request-for-Clarification-and-Exhibits.pdf"
+  },
+  "luma_sal": {
+   "title": "NotiCel, LUMA completes interconnection of a 120 MW solar project (Dec 17, 2026)",
+   "url": "https://noticel.com/en/ultima-hora/20261217/luma-completa-interconexion-de-proyecto-de-120-megavatios-de-generacion-solar/"
+  },
+  "nu_jul26": {
+   "title": "NotiUno, 700 megawatts lost to failures at Genera units (Jul 2026)",
+   "url": "https://www.notiuno.com/noticias/gobierno-y-politica/700-megavatios-menos-por-fallas-en-unidades-de-genera/article_5493a9cf-52b3-41d3-81fb-721c85950032.html"
+  },
+  "sjds_oct26": {
+   "title": "The San Juan Daily Star, LUMA on generation availability (Oct 2026)",
+   "url": "https://www.sanjuandailystar.com/post/luma-says-it-is-not-seeking-an-energy-rate-hike"
+  },
+  "luma_jan26": {
+   "title": "LUMA, monthly generation performance report (Jan 2026)",
+   "url": "https://lumapr.com/wp-content/uploads/2026/03/2026.01-January_Generation-Performance-Report.pdf"
+  },
+  "os_2003": {
+   "title": "PREPA bond official statement, Series NN (2003)",
+   "url": "https://docs.pr.gov/files/AAFAF/Puerto%20Rico%20Issuers/Puerto%20Rico%20Electric%20Power%20Authority%20(PREPA)/2003/Power-Revenue-Bonds-Series-NN.pdf?csf=1&web=1&e=cw7LH1"
+  },
+  "os_2008": {
+   "title": "PREPA bond official statement, Series WW (2008)",
+   "url": "https://docs.pr.gov/files/AAFAF/Puerto%20Rico%20Issuers/Puerto%20Rico%20Electric%20Power%20Authority%20(PREPA)/2008/Power-Revenue-Bonds-Series-WW.pdf?csf=1&e=kQ6zs6&web=1"
+  },
+  "os_2010": {
+   "title": "PREPA bond official statement, Series DDD (Sep 2010)",
+   "url": "https://docs.pr.gov/files/AAFAF/Puerto%20Rico%20Issuers/Puerto%20Rico%20Electric%20Power%20Authority%20(PREPA)/2010/SEPTEMBER/Power-Revenue-Refunding-Bonds-Series-DDD.pdf?csf=1&web=1&e=6Yj8kh"
+  },
+  "os_2013": {
+   "title": "PREPA bond official statement, Series 2013A",
+   "url": "https://docs.pr.gov/files/AAFAF/Puerto%20Rico%20Issuers/Puerto%20Rico%20Electric%20Power%20Authority%20(PREPA)/2013/Power-Revenue-Bonds-Series-2013-A.pdf?csf=1&e=c9Pfa4&web=1"
+  },
+  "calce_2017": {
+   "title": "El Calce, statement by the PREPA director (Feb 27, 2017)",
+   "url": "https://www.elcalce.com/contexto/calmense-aee-rechaza-ocurra-un-apagon-masivo/"
+  },
+  "fossil_2019": {
+   "title": "PREPA Fossil Generation Status Report (Jan 23, 2019)",
+   "url": "https://docs.pr.gov/files/AAFAF/Financial_Documents/PREPA%20Quarterly%20Budget%20to%20Actual%20Reports/13-Week%20Cash%20Flow/2019/JANUARY/1_23_2019%20PREPA.pdf?csf=1&web=1&e=7Aubxd"
+  },
+  "luma_ops_2022": {
+   "title": "LUMA System Operations Report 2022",
+   "url": "https://energia.pr.gov/wp-content/uploads/sites/7/2023/08/20230823-Motion-to-Submit-System-Operations-Report-2022.pdf"
+  },
+  "luma_2408": {
+   "title": "LUMA generation report, Aug 2024",
+   "url": "https://lumapr.com/wp-content/uploads/2024/10/August-2024-Monthly-Generation-Performance-Report.pdf"
+  },
+  "luma_2412": {
+   "title": "LUMA generation report, Dec 2024",
+   "url": "https://lumapr.com/wp-content/uploads/2025/01/2024.12_Generation-Performance-Report.pdf"
+  },
+  "luma_2501": {
+   "title": "LUMA generation report, Jan 2025",
+   "url": "https://lumapr.com/wp-content/uploads/2025/11/2025.01-January_Generation-Performance-Report.pdf"
+  },
+  "luma_2504": {
+   "title": "LUMA generation report, Apr 2025",
+   "url": "https://lumapr.com/wp-content/uploads/2025/11/2025.04-April_Generation-Performance-Report.pdf"
+  },
+  "luma_2506": {
+   "title": "LUMA generation report, Jun 2025",
+   "url": "https://lumapr.com/wp-content/uploads/2025/11/2025.06-June_Generation-Performance-Report.pdf"
+  },
+  "luma_2509": {
+   "title": "LUMA generation report, Sep 2025",
+   "url": "https://lumapr.com/wp-content/uploads/2025/12/2025.09-September_Generation-Performance-Report.pdf"
+  },
+  "luma_2511": {
+   "title": "LUMA generation report, Nov 2025",
+   "url": "https://lumapr.com/wp-content/uploads/2026/01/2025.11-November-Generation-Performance-Report.pdf"
+  },
+  "luma_2601": {
+   "title": "LUMA generation report, Jan 2026",
+   "url": "https://lumapr.com/wp-content/uploads/2026/03/2026.01-January_Generation-Performance-Report.pdf"
   }
  },
  "units": [
@@ -220,9 +328,21 @@
    ],
    "live_note": "Live output is the whole Caonillas system.",
    "src": [
-    "coop_hydro"
+    "coop_hydro",
+    "bv_hydro"
    ],
-   "kind": "unit"
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 20,
+     "year": 2017,
+     "label": "2017",
+     "why": "Flooded by Hurricane María.",
+     "src": [
+      "bv_hydro"
+     ]
+    }
+   ]
   },
   {
    "year": 1950,
@@ -239,10 +359,22 @@
    "status": "Out of service (per the hydro cooperative)",
    "story": "A small second powerhouse in the Caonillas system.",
    "src": [
-    "coop_hydro"
+    "coop_hydro",
+    "bv_hydro"
    ],
    "kind": "unit",
-   "live": []
+   "live": [],
+   "out": [
+    {
+     "mw": 4,
+     "year": 1998,
+     "label": "1998",
+     "why": "Flooded by Hurricane Georges.",
+     "src": [
+      "bv_hydro"
+     ]
+    }
+   ]
   },
   {
    "year": 1959,
@@ -262,7 +394,18 @@
     "sl_cs"
    ],
    "kind": "unit",
-   "live": []
+   "live": [],
+   "out": [
+    {
+     "mw": 50,
+     "year": 2003,
+     "label": "2003",
+     "why": "Last ran in 2003; later declared irreparable.",
+     "src": [
+      "sl_cs"
+     ]
+    }
+   ]
   },
   {
    "year": 1960,
@@ -282,7 +425,18 @@
     "sl_cs"
    ],
    "kind": "unit",
-   "live": []
+   "live": [],
+   "out": [
+    {
+     "mw": 50,
+     "year": 2003,
+     "label": "2003",
+     "why": "Last ran in 2003; later declared irreparable.",
+     "src": [
+      "sl_cs"
+     ]
+    }
+   ]
   },
   {
    "year": 1960,
@@ -304,7 +458,18 @@
    "src": [
     "sl_ps"
    ],
-   "kind": "unit"
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 85,
+     "year": 2020,
+     "label": "Aug 2020",
+     "why": "Out since August 2020; reported at the end of its life.",
+     "src": [
+      "sl_ps"
+     ]
+    }
+   ]
   },
   {
    "year": 1961,
@@ -326,7 +491,18 @@
    "src": [
     "sl_ps"
    ],
-   "kind": "unit"
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 85,
+     "year": 2016,
+     "label": "Dec 2016",
+     "why": "Feedwater pump failure; declared irreparable and used for spare parts.",
+     "src": [
+      "sl_ps"
+     ]
+    }
+   ]
   },
   {
    "year": 1962,
@@ -348,7 +524,18 @@
    "src": [
     "sl_cs"
    ],
-   "kind": "unit"
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 85,
+     "year": 2016,
+     "label": "2016",
+     "why": "Out of service since 2016, awaiting decommissioning.",
+     "src": [
+      "sl_cs"
+     ]
+    }
+   ]
   },
   {
    "year": 1963,
@@ -370,7 +557,18 @@
    "src": [
     "sl_cs"
    ],
-   "kind": "unit"
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 85,
+     "year": 2016,
+     "label": "2016",
+     "why": "Out of service since 2016, awaiting decommissioning.",
+     "src": [
+      "sl_cs"
+     ]
+    }
+   ]
   },
   {
    "year": 1965,
@@ -408,15 +606,27 @@
    "owner": "PREPA (public)",
    "operator": "Genera PR (private operator, since July 2023)",
    "funding": "Public money: built by PREPA (then the Water Resources Authority), a public corporation that pays for plants from electricity sales and its own revenue bonds, not from the Commonwealth's general budget.",
-   "status": "Limited by air-emission (MATS) rules",
+   "status": "Out of service (left out of LUMA's 2026 fleet table)",
    "story": "Began commercial operation on July 15, 1966.",
    "live": [
     "San Juan Steam|Unit 8"
    ],
    "src": [
-    "sl_sj"
+    "sl_sj",
+    "luma_2026"
    ],
-   "kind": "unit"
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 100,
+     "year": 2024,
+     "label": "By 2024",
+     "why": "Limited to emergencies in 2020. Missing from the operator's monthly generation reports since July 2024 and from LUMA's 2026 fleet table. The date it stopped was not found.",
+     "src": [
+      "luma_2026"
+     ]
+    }
+   ]
   },
   {
    "year": 1967,
@@ -500,7 +710,7 @@
    "owner": "PREPA (public)",
    "operator": "Genera PR (private operator, since July 2023)",
    "funding": "Public money: built by PREPA (then the Water Resources Authority), a public corporation that pays for plants from electricity sales and its own revenue bonds, not from the Commonwealth's general budget.",
-   "status": "Long-term outage",
+   "status": "Out of service; not expected to return",
    "story": "Began commercial operation on June 7, 1968: the last steam unit built at San Juan.",
    "live": [
     "San Juan Steam|Unit 10"
@@ -508,7 +718,18 @@
    "src": [
     "sl_sj"
    ],
-   "kind": "unit"
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 100,
+     "year": 2020,
+     "label": "By 2020",
+     "why": "A November 2020 engineering report did not expect it to return. The date it stopped was not found.",
+     "src": [
+      "sl_sj"
+     ]
+    }
+   ]
   },
   {
    "year": 1971,
@@ -552,9 +773,21 @@
    ],
    "src": [
     "p3_peak",
-    "rfq_2020"
+    "rfq_2020",
+    "vb_2024"
    ],
-   "kind": "unit"
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 42,
+     "year": 2024,
+     "label": "2024",
+     "why": "Classified unavailable; decommissioning plan filed in August 2024.",
+     "src": [
+      "vb_2024"
+     ]
+    }
+   ]
   },
   {
    "year": 1971,
@@ -594,7 +827,7 @@
    "owner": "PREPA (public)",
    "operator": "Genera PR (private operator, since July 2023)",
    "funding": "Public money: built by PREPA (then the Water Resources Authority), a public corporation that pays for plants from electricity sales and its own revenue bonds, not from the Commonwealth's general budget.",
-   "status": "Partly out of service; replacement planned",
+   "status": "Being decommissioned (authorized April 2026); replacement planned",
    "story": "One unit has been out since 2016. Genera has listed the old peakers for demolition and new units for the site.",
    "live": [
     "GT stations (peakers)|Yabucoa"
@@ -602,9 +835,34 @@
    "src": [
     "p3_peak",
     "rfq_2020",
-    "gen_peak"
+    "gen_peak",
+    "ya_2026",
+    "gen_aug26"
    ],
-   "kind": "unit"
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 21,
+     "year": 2016,
+     "label": "2016",
+     "why": "First turbine, out since 2016.",
+     "src": [
+      "p3_peak",
+      "rfq_2020",
+      "gen_peak"
+     ]
+    },
+    {
+     "mw": 21,
+     "year": 2026,
+     "label": "Apr 2026",
+     "why": "Second turbine. LUMA authorized disconnecting and decommissioning the site on April 10, 2026.",
+     "src": [
+      "gen_aug26",
+      "ya_2026"
+     ]
+    }
+   ]
   },
   {
    "year": 1972,
@@ -842,7 +1100,7 @@
    "owner": "PREPA (public)",
    "operator": "Genera PR (private operator, since July 2023)",
    "funding": "Public money: built by PREPA (then the Water Resources Authority), a public corporation that pays for plants from electricity sales and its own revenue bonds, not from the Commonwealth's general budget.",
-   "status": "Operating",
+   "status": "Turbines 2 and 3 in the fleet; turbine 1 out of service",
    "story": "Three simple-cycle turbines on the north coast, among PREPA's newer peaking units.",
    "live": [
     "Cambalache|Gas 1",
@@ -850,9 +1108,21 @@
     "Cambalache|Gas 3"
    ],
    "src": [
-    "gem_cb"
+    "gem_cb",
+    "luma_2026"
    ],
-   "kind": "unit"
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 82.7,
+     "year": 2024,
+     "label": "By 2024",
+     "why": "Turbine 1 only. Missing from the operator's monthly generation reports since July 2024 and from LUMA's 2026 fleet table. The date it stopped was not found.",
+     "src": [
+      "luma_2026"
+     ]
+    }
+   ]
   },
   {
    "year": 2000,
@@ -1388,7 +1658,7 @@
    "kind": "unit"
   },
   {
-   "year": null,
+   "year": 1953,
    "plant": "Yauco 1 and 2",
    "unit": "Hydro plants",
    "place": "Yauco",
@@ -1399,20 +1669,33 @@
    "owner": "PREPA (public)",
    "operator": "PREPA",
    "funding": "Public (PREPA).",
-   "status": "Yauco 2 available (2023)",
-   "story": "The largest hydro system by capacity. Its in-service years were not found in the public sources checked.",
+   "status": "Yauco 2 operating; Yauco 1 out of service since 2014",
+   "story": "The largest hydro system by capacity, built in 1953. Another PREPA filing gives 1956 for Yauco 1.",
    "live": [
     "Yauco (hydro)|Hidro 1",
     "Yauco (hydro)|Hidro 2",
     "Yauco (hydro)|Hidro 3"
    ],
    "src": [
-    "hydro_2023"
+    "hydro_2023",
+    "bv_hydro"
    ],
-   "kind": "unit"
+   "kind": "unit",
+   "mw_note": "Yauco 1, 25 MW; Yauco 2, about 9 MW",
+   "out": [
+    {
+     "mw": 25,
+     "year": 2014,
+     "label": "2014",
+     "why": "Yauco 1 only: stopped over vibration problems and was later found dismantled.",
+     "src": [
+      "bv_hydro"
+     ]
+    }
+   ]
   },
   {
-   "year": null,
+   "year": 1930,
    "plant": "Río Blanco",
    "unit": "Hydro plant",
    "place": "Naguabo",
@@ -1423,16 +1706,218 @@
    "owner": "PREPA (public)",
    "operator": "PREPA",
    "funding": "Public (PREPA).",
-   "status": "Offline in 2021; repairs planned",
-   "story": "A small eastern hydro plant. Its in-service year was not found in the public sources checked.",
+   "status": "Out of service since 2011; repairs planned",
+   "story": "A small eastern hydro plant, built in 1930.",
    "live": [
     "Rio Blanco (hydro)|Hidro 1",
     "Rio Blanco (hydro)|Hidro 2"
    ],
    "src": [
+    "hydro_2023",
+    "bv_hydro"
+   ],
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 5,
+     "year": 2011,
+     "label": "May 2011",
+     "why": "Stopped over concerns about its water pipe (penstock).",
+     "src": [
+      "bv_hydro"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 1915,
+   "plant": "Carite 1",
+   "unit": "Hydro plant",
+   "place": "Guayama",
+   "type": "Hydro",
+   "fuel": "Water",
+   "mw": 6,
+   "mw_note": "After units added in 1924 and 1931",
+   "sector": "public",
+   "owner": "PREPA (public)",
+   "operator": "PREPA",
+   "funding": "Public money: built by the government's irrigation service, later part of PREPA.",
+   "status": "Retired (stopped 1972, decommissioned 1999)",
+   "story": "The first government-owned power plant in Puerto Rico. It reached 6 MW with units added in 1924 and 1931.",
+   "live": [],
+   "src": [
     "hydro_2023"
    ],
-   "kind": "unit"
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 6,
+     "year": 1972,
+     "label": "1972",
+     "why": "The Carite system stopped in 1972 and was decommissioned in 1999.",
+     "src": [
+      "hydro_2023"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 1928,
+   "plant": "Carite 2",
+   "unit": "Hydro plant",
+   "place": "Guayama",
+   "type": "Hydro",
+   "fuel": "Water",
+   "mw": 1.2,
+   "sector": "public",
+   "owner": "PREPA (public)",
+   "operator": "PREPA",
+   "funding": "Public money: built by the government's irrigation service, later part of PREPA.",
+   "status": "Retired (stopped 1972, decommissioned 1999)",
+   "story": "Second plant of the Carite system. Other histories date it to 1922.",
+   "live": [],
+   "src": [
+    "hydro_2023"
+   ],
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 1.2,
+     "year": 1972,
+     "label": "1972",
+     "why": "The Carite system stopped in 1972 and was decommissioned in 1999.",
+     "src": [
+      "hydro_2023"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 1936,
+   "plant": "Carite 3",
+   "unit": "Hydro plant",
+   "place": "Guayama",
+   "type": "Hydro",
+   "fuel": "Water",
+   "mw": 0.8,
+   "sector": "public",
+   "owner": "PREPA (public)",
+   "operator": "PREPA",
+   "funding": "Public money: built by the government's irrigation service, later part of PREPA.",
+   "status": "Retired (stopped 1972, decommissioned 1999)",
+   "story": "Third plant of the Carite system.",
+   "live": [],
+   "src": [
+    "hydro_2023"
+   ],
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 0.8,
+     "year": 1972,
+     "label": "1972",
+     "why": "The Carite system stopped in 1972 and was decommissioned in 1999.",
+     "src": [
+      "hydro_2023"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 1950,
+   "plant": "San Juan Steam",
+   "unit": "Original units 1–4",
+   "place": "San Juan",
+   "type": "Steam",
+   "fuel": "Heavy fuel oil",
+   "mw": 80,
+   "mw_note": "4 × 20 MW",
+   "sector": "public",
+   "owner": "PREPA (public)",
+   "operator": "PREPA",
+   "funding": "Public money: built by PREPA (then the Water Resources Authority), a public corporation that pays for plants from electricity sales and its own revenue bonds, not from the Commonwealth's general budget.",
+   "status": "Retired (1970s, demolished)",
+   "story": "The first steam units at San Juan, built in 1950. The engineering report of 2020 lists them at a nominal 22 MW each.",
+   "live": [],
+   "src": [
+    "epa_sj"
+   ],
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 80,
+     "year": 1975,
+     "label": "1970s",
+     "why": "Permanently retired and demolished in the 1970s. The exact year was not found.",
+     "src": [
+      "epa_sj"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 1956,
+   "plant": "San Juan Steam",
+   "unit": "Original units 5 and 6",
+   "place": "San Juan",
+   "type": "Steam",
+   "fuel": "Heavy fuel oil",
+   "mw": 88,
+   "mw_note": "2 × 44 MW",
+   "sector": "public",
+   "owner": "PREPA (public)",
+   "operator": "PREPA",
+   "funding": "Public money: built by PREPA (then the Water Resources Authority), a public corporation that pays for plants from electricity sales and its own revenue bonds, not from the Commonwealth's general budget.",
+   "status": "Retired (1996)",
+   "story": "Built around 1956. Their place was taken by the combined-cycle units 5 and 6 in 2008.",
+   "live": [],
+   "src": [
+    "epa_sj"
+   ],
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 88,
+     "year": 1996,
+     "label": "1996",
+     "why": "Deactivated in 1996, before the combined-cycle units replaced them.",
+     "src": [
+      "epa_sj"
+     ]
+    }
+   ]
+  },
+  {
+   "year": 1972,
+   "plant": "Mayagüez",
+   "unit": "Original gas turbines (4)",
+   "place": "Mayagüez",
+   "type": "Gas turbine",
+   "fuel": "Diesel",
+   "mw": 84,
+   "mw_note": "4 × 21 MW",
+   "sector": "public",
+   "owner": "PREPA (public)",
+   "operator": "PREPA",
+   "funding": "Public money: built by PREPA (then the Water Resources Authority), a public corporation that pays for plants from electricity sales and its own revenue bonds, not from the Commonwealth's general budget.",
+   "status": "Retired (fiscal year 2009, removed)",
+   "story": "Four early-1970s peaking turbines, replaced by the four TwinPac units.",
+   "live": [],
+   "src": [
+    "ce_2009"
+   ],
+   "kind": "unit",
+   "out": [
+    {
+     "mw": 84,
+     "year": 2009,
+     "label": "2009",
+     "why": "Retired and removed in fiscal year 2009, replaced by 220 MW of new turbines.",
+     "src": [
+      "ce_2009"
+     ]
+    }
+   ]
   }
  ],
  "milestones": [
@@ -1495,5 +1980,377 @@
     "crs"
    ]
   }
- ]
+ ],
+ "testing": {
+  "updated": "2026-12-26",
+  "src": [
+   "luma_sal"
+  ],
+  "projects": [
+   {
+    "name": "CIRO One (Salinas)",
+    "mw": 90
+   },
+   {
+    "name": "Jobos Solar",
+    "mw": 80
+   },
+   {
+    "name": "Yabucoa Solar",
+    "mw": 32
+   },
+   {
+    "name": "Salinas Solar",
+    "mw": 120
+   }
+  ]
+ },
+ "parts": {
+  "note": "Nameplate MW of each dashboard unit id inside a multi-unit entry, used to size what is not running now.",
+  "mw": {
+   "Garzas (hydro)|Hidro 1": 3.6,
+   "Garzas (hydro)|Hidro 2": 3.6,
+   "Garzas (hydro)|Hidro 3": 5,
+   "Palo Seco GT/CT|GT1": 21,
+   "Palo Seco GT/CT|GT2": 21,
+   "Palo Seco GT/CT|GT3": 21,
+   "Palo Seco GT/CT|GT4": 21,
+   "Palo Seco GT/CT|GT5": 21,
+   "Palo Seco GT/CT|GT6": 21,
+   "Palo Seco GT/CT|CT Block 1": 27,
+   "Palo Seco GT/CT|CT Block 2": 27,
+   "Palo Seco GT/CT|CT Block 3": 27,
+   "Aguirre CC 1|Gas 1": 50,
+   "Aguirre CC 1|Gas 2": 50,
+   "Aguirre CC 1|Gas 3": 50,
+   "Aguirre CC 1|Gas 4": 50,
+   "Aguirre CC 2|Gas 1": 50,
+   "Aguirre CC 2|Gas 2": 50,
+   "Aguirre CC 2|Gas 3": 50,
+   "Aguirre CC 2|Gas 4": 50,
+   "Aguirre CC 1|STG 1": 96,
+   "Aguirre CC 2|STG 2": 96,
+   "San Juan CC|CTG 5": 168,
+   "San Juan CC|CTG 6": 168,
+   "San Juan CC|STG 5": 64,
+   "San Juan CC|STG 6": 64,
+   "Aguirre GT/CT|GT1": 21,
+   "Aguirre GT/CT|GT2": 21,
+   "Costa Sur GT/CT|GT1": 21,
+   "Costa Sur GT/CT|GT2": 21,
+   "Cambalache|Gas 1": 0,
+   "Cambalache|Gas 2": 82.65,
+   "Cambalache|Gas 3": 82.65,
+   "Yauco (hydro)|Hidro 1": 0,
+   "Yauco (hydro)|Hidro 2": 4.5,
+   "Yauco (hydro)|Hidro 3": 4.5,
+   "EcoEléctrica|Gas 1": 169,
+   "EcoEléctrica|Gas 2": 169,
+   "EcoEléctrica|STG": 169,
+   "AES|Unit 1": 227,
+   "AES|Unit 2": 227,
+   "Dos Bocas (hydro)|Hidro 1": 6,
+   "Dos Bocas (hydro)|Hidro 2": 6,
+   "Dos Bocas (hydro)|Hidro 3": 6
+  }
+ },
+ "waiting": {
+  "Aguirre Steam|Unit 1": {
+   "why": "Failed in February 2025. LUMA counts on about two years of repairs.",
+   "src": [
+    "luma_2026"
+   ]
+  },
+  "San Juan Steam|Unit 7": {
+   "why": "Out with a boiler failure in July 2026.",
+   "src": [
+    "nu_jul26"
+   ]
+  },
+  "San Juan Steam|Unit 9": {
+   "why": "Out of service in October 2026, according to LUMA.",
+   "src": [
+    "sjds_oct26"
+   ]
+  },
+  "San Juan CC|STG 6": {
+   "why": "Out since June 2024, according to LUMA in January 2026.",
+   "src": [
+    "luma_jan26"
+   ]
+  }
+ },
+ "available": {
+  "decades": {
+   "1990": 1999,
+   "2000": 2009,
+   "2010": 2019
+  },
+  "rows": [
+   {
+    "y": 1995,
+    "when": "Fiscal year 1995",
+    "pct": 72,
+    "cap": null,
+    "mw": null,
+    "est": true,
+    "src": [
+     "os_2003"
+    ]
+   },
+   {
+    "y": 1998,
+    "when": "Fiscal year 1998",
+    "pct": 80,
+    "cap": 4398,
+    "mw": 3520,
+    "est": true,
+    "src": [
+     "os_2003"
+    ]
+   },
+   {
+    "y": 1999,
+    "when": "Fiscal year 1999",
+    "pct": 79,
+    "cap": 4398,
+    "mw": 3470,
+    "est": true,
+    "src": [
+     "os_2003"
+    ]
+   },
+   {
+    "y": 2000,
+    "when": "Fiscal year 2000",
+    "pct": 78,
+    "cap": 4905,
+    "mw": 3830,
+    "est": true,
+    "src": [
+     "os_2003"
+    ]
+   },
+   {
+    "y": 2001,
+    "when": "Fiscal year 2001",
+    "pct": 80,
+    "cap": 4905,
+    "mw": 3920,
+    "est": true,
+    "src": [
+     "os_2003"
+    ]
+   },
+   {
+    "y": 2002,
+    "when": "Fiscal year 2002",
+    "pct": 80,
+    "cap": 4905,
+    "mw": 3920,
+    "est": true,
+    "src": [
+     "os_2003"
+    ]
+   },
+   {
+    "y": 2003,
+    "when": "Fiscal year 2003",
+    "pct": 81,
+    "cap": 5359,
+    "mw": 4340,
+    "est": true,
+    "src": [
+     "os_2008"
+    ]
+   },
+   {
+    "y": 2004,
+    "when": "Fiscal year 2004",
+    "pct": 81,
+    "cap": 5359,
+    "mw": 4340,
+    "est": true,
+    "src": [
+     "os_2008"
+    ]
+   },
+   {
+    "y": 2005,
+    "when": "Fiscal year 2005",
+    "pct": 85,
+    "cap": 5365,
+    "mw": 4560,
+    "est": true,
+    "src": [
+     "os_2008"
+    ]
+   },
+   {
+    "y": 2006,
+    "when": "Fiscal year 2006",
+    "pct": 87,
+    "cap": 5365,
+    "mw": 4670,
+    "est": true,
+    "src": [
+     "os_2010"
+    ]
+   },
+   {
+    "y": 2007,
+    "when": "Fiscal year 2007",
+    "pct": 84,
+    "cap": 5365,
+    "mw": 4510,
+    "est": true,
+    "src": [
+     "os_2010"
+    ]
+   },
+   {
+    "y": 2008,
+    "when": "Fiscal year 2008",
+    "pct": 80,
+    "cap": 5372,
+    "mw": 4300,
+    "est": true,
+    "src": [
+     "os_2010"
+    ]
+   },
+   {
+    "y": 2009,
+    "when": "Fiscal year 2009",
+    "pct": 76,
+    "cap": 5839,
+    "mw": 4440,
+    "est": true,
+    "src": [
+     "os_2013"
+    ]
+   },
+   {
+    "y": 2010,
+    "when": "Fiscal year 2010",
+    "pct": 78,
+    "cap": 5839,
+    "mw": 4550,
+    "est": true,
+    "src": [
+     "os_2013"
+    ]
+   },
+   {
+    "y": 2011,
+    "when": "Fiscal year 2011",
+    "pct": 84,
+    "cap": 5839,
+    "mw": 4900,
+    "est": true,
+    "src": [
+     "os_2013"
+    ]
+   },
+   {
+    "y": 2012,
+    "when": "Fiscal year 2012",
+    "pct": 80,
+    "cap": 5839,
+    "mw": 4670,
+    "est": true,
+    "src": [
+     "os_2013"
+    ]
+   },
+   {
+    "y": 2013,
+    "when": "Fiscal year 2013",
+    "pct": 79,
+    "cap": 5839,
+    "mw": 4610,
+    "est": true,
+    "src": [
+     "os_2013"
+    ]
+   },
+   {
+    "y": 2017,
+    "when": "Feb 27, 2017 (one day)",
+    "pct": 67,
+    "cap": 5839,
+    "mw": 3888,
+    "day": true,
+    "src": [
+     "calce_2017"
+    ]
+   },
+   {
+    "y": 2019,
+    "when": "Jan 23, 2019 (one day)",
+    "pct": 75,
+    "cap": 5353,
+    "mw": 4024,
+    "day": true,
+    "note": "Large fossil units only. Includes 757 MW that could run but were idle to save fuel.",
+    "src": [
+     "fossil_2019"
+    ]
+   },
+   {
+    "y": 2022,
+    "when": "Jun 2021 to Jun 2022",
+    "pct": 56,
+    "cap": 5751,
+    "mw": 3202,
+    "src": [
+     "luma_ops_2022"
+    ]
+   },
+   {
+    "y": 2023,
+    "when": "Jul to Dec 2022",
+    "pct": 51,
+    "cap": 5751,
+    "mw": 2956,
+    "src": [
+     "luma_ops_2022"
+    ]
+   },
+   {
+    "y": 2024,
+    "when": "2024",
+    "pct": 48.5,
+    "mw": null,
+    "note": "Average of the two monthly reports found.",
+    "src": [
+     "luma_2408",
+     "luma_2412"
+    ]
+   },
+   {
+    "y": 2025,
+    "when": "2025",
+    "pct": 52.4,
+    "mw": null,
+    "note": "Average of the five monthly reports found.",
+    "src": [
+     "luma_2501",
+     "luma_2504",
+     "luma_2506",
+     "luma_2509",
+     "luma_2511"
+    ]
+   },
+   {
+    "y": 2026,
+    "when": "Jan 2026",
+    "pct": 55,
+    "mw": 2960,
+    "src": [
+     "luma_2601"
+    ]
+   }
+  ]
+ }
 }

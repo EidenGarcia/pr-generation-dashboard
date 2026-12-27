@@ -17,17 +17,35 @@
     return { div: 'home', target: null };
   }
 
+  // Subsections inside a division (Plant history: Timeline, Capacity). A link to anything inside one opens it.
+  // Returns where to scroll: the bar of subsections when the link is the subsection itself.
+  function subsection(name, target) {
+    const box = divs.find((d) => d.dataset.div === name), panels = box ? Array.from(box.querySelectorAll('.sub-panel')) : [];
+    if (!panels.length) return target;
+    const inside = target && target.closest('.sub-panel');
+    const open = inside || (target ? panels.find((p) => !p.hidden) : null) || panels[0];
+    for (const p of panels) p.hidden = p !== open;
+    const bar = box.querySelector('.sub-tabs');
+    for (const a of bar.querySelectorAll('a')) { if (a.dataset.sub === open.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); }
+    return target && target === open ? bar : target;
+  }
+
   function show(name, target) {
     const changed = name !== current;
     current = name;
     for (const d of divs) d.hidden = d.dataset.div !== name;
+    const top = changed || (!target && !!document.querySelector('#div-' + name + ' .sub-panel'));
+    target = subsection(name, target);
+    // Mark the open subsection in the menu under its tab.
+    const sub = document.querySelector('#div-' + name + ' .sub-panel:not([hidden])');
+    for (const a of document.querySelectorAll('.nav-menu a')) { if (sub && a.dataset.sub === sub.id) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); }
     for (const t of tabs) {
       if (t.dataset.tab === name) t.setAttribute('aria-current', 'page'); else t.removeAttribute('aria-current');
     }
     // Keep the active tab visible in the horizontally scrolling bar (without moving the page).
     const bar = document.getElementById('div-tabs'), tab = tabs.find((t) => t.dataset.tab === name);
     if (bar && tab) {
-      const l = tab.offsetLeft - bar.offsetLeft, r = l + tab.offsetWidth;
+      const l = tab.offsetLeft - bar.offsetLeft, more = tab.nextElementSibling, r = l + tab.offsetWidth + (more && more.matches('.nav-more') ? more.offsetWidth : 0);
       if (l < bar.scrollLeft) bar.scrollLeft = l - 8;
       else if (r > bar.scrollLeft + bar.clientWidth) bar.scrollLeft = r - bar.clientWidth + 8;
     }
@@ -35,7 +53,7 @@
     if (changed) window.dispatchEvent(new Event('resize'));
     const place = () => {
       if (target) target.scrollIntoView({ block: 'start' });
-      else if (changed) window.scrollTo({ top: 0 });
+      else if (top) window.scrollTo({ top: 0 });
     };
     place();
     // The redraw is debounced (150 ms) and can change heights; place again once it has run.
@@ -47,6 +65,54 @@
   function route() { const r = resolve(location.hash); show(r.div, r.target); }
   window.addEventListener('hashchange', route);
   route();
+})();
+
+/* Menu under the History tab. It sits outside the scrolling bar, so the bar cannot cut it off.
+   Mouse: opens on hover. Touch and keyboard: the arrow button opens it. */
+(function () {
+  const btn = document.getElementById('nav-history-btn'), menu = document.getElementById('nav-history');
+  if (!btn || !menu) return;
+  const link = btn.previousElementSibling, nav = btn.closest('.site-nav'), bar = document.getElementById('div-tabs');
+  const items = Array.from(menu.querySelectorAll('a'));
+  let timer = null, pinned = false;
+  function open(pin) {
+    clearTimeout(timer);
+    pinned = pinned || pin;
+    menu.hidden = false;
+    btn.setAttribute('aria-expanded', 'true');
+    const n = nav.getBoundingClientRect(), left = link.getBoundingClientRect().left - n.left;
+    menu.style.left = Math.max(8, Math.min(left, n.width - menu.offsetWidth - 8)) + 'px';
+  }
+  function close() {
+    clearTimeout(timer);
+    pinned = false;
+    menu.hidden = true;
+    btn.setAttribute('aria-expanded', 'false');
+  }
+  for (const el of [link, btn, menu]) {
+    el.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') open(false); });
+    el.addEventListener('pointerleave', (e) => { if (e.pointerType === 'mouse' && !pinned) { clearTimeout(timer); timer = setTimeout(close, 200); } });
+  }
+  btn.addEventListener('click', (e) => {
+    if (!menu.hidden && (pinned || e.detail === 0)) return close();
+    open(true);
+    if (e.detail === 0) items[0].focus(); // opened from the keyboard
+  });
+  link.addEventListener('click', close);
+  menu.addEventListener('click', (e) => { if (e.target.closest('a')) close(); });
+  document.addEventListener('pointerdown', (e) => { if (!menu.hidden && !menu.contains(e.target) && !btn.contains(e.target)) close(); });
+  document.addEventListener('keydown', (e) => {
+    if (menu.hidden) return;
+    const i = items.indexOf(document.activeElement);
+    if (e.key === 'Escape') { close(); if (i >= 0) btn.focus(); }
+    else if (i < 0) return;
+    else if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); items[(i + (e.key === 'ArrowDown' ? 1 : items.length - 1)) % items.length].focus(); }
+    else if (e.key === 'Tab' && e.shiftKey && i === 0) { e.preventDefault(); close(); btn.focus(); }
+    else if (e.key === 'Tab' && !e.shiftKey && i === items.length - 1) { btn.focus(); close(); } // then Tab moves on to the next tab
+  });
+  bar.addEventListener('scroll', close);
+  window.addEventListener('resize', close);
+  window.addEventListener('hashchange', close);
 })();
 
 /* Glossary search: hides terms (and empty groups) that do not match. */

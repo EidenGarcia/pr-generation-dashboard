@@ -22,7 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/theme.css?v=20261124">
 <link rel="stylesheet" href="assets/live.css?v=20261124">
-<link rel="stylesheet" href="assets/divisions.css?v=20261225b">
+<link rel="stylesheet" href="assets/divisions.css?v=20261226i">
 </head>
 <body>
 <header class="site-header">
@@ -42,7 +42,9 @@
     <img class="sh-map" src="assets/brand/pr-map.svg" width="568" height="184" alt="Map of Puerto Rico with a star over San Juan">
   </div></div>
 </header>
-<nav class="site-nav" aria-label="Main"><div class="sh-inner"><div class="div-tabs" id="div-tabs"><a href="#home" data-tab="home">Home</a><a href="#now" data-tab="now">Right Now</a><a href="#plants" data-tab="plants">Plants</a><a href="#history" data-tab="history">History</a><a href="#price" data-tab="price">Price per kWh</a><a href="#trends" data-tab="trends">Generation</a><a href="#reliability" data-tab="reliability">Reliability</a><a href="#frequency" data-tab="frequency">Frequency</a><a href="#cost" data-tab="cost">Cost &amp; Dispatch</a><a href="#records" data-tab="records">Records</a><a href="#glossary" data-tab="glossary">Glossary</a><a href="#about" data-tab="about">About</a></div></div></nav>
+<nav class="site-nav" aria-label="Main"><div class="sh-inner"><div class="div-tabs" id="div-tabs"><a href="#home" data-tab="home">Home</a><a href="#now" data-tab="now">Right Now</a><a href="#plants" data-tab="plants">Plants</a><a href="#history" data-tab="history">History</a><button class="nav-more" id="nav-history-btn" type="button" aria-expanded="false" aria-controls="nav-history" aria-label="Show History sections"><svg viewBox="0 0 12 12" width="12" height="12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button><a href="#price" data-tab="price">Price per kWh</a><a href="#trends" data-tab="trends">Generation</a><a href="#reliability" data-tab="reliability">Reliability</a><a href="#frequency" data-tab="frequency">Frequency</a><a href="#cost" data-tab="cost">Cost &amp; Dispatch</a><a href="#records" data-tab="records">Records</a><a href="#glossary" data-tab="glossary">Glossary</a><a href="#about" data-tab="about">About</a></div></div>
+  <div class="nav-menu" id="nav-history" hidden><a href="#history-timeline" data-sub="history-timeline"><b>Timeline</b><span>Every plant, from oldest to newest</span></a><a href="#history-capacity" data-sub="history-capacity"><b>Capacity</b><span>What was added, lost and available</span></a></div>
+</nav>
 <div class="status-strip"><div class="sh-inner">
   <div class="livectl" id="livectl" role="status" aria-live="polite">
     <span class="live-dot" aria-hidden="true"></span>
@@ -106,7 +108,7 @@
         <div class="ex-ico"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/><path d="M3 4v4h4"/></svg></div>
         <h3><a href="#history">Plant history</a></h3>
         <p>The story of every plant and unit: when it entered service, how old it is, how big it is, whether it is public or private, and where the money to build it came from, ordered from the oldest to the newest. All from public records.</p>
-        <ul><li><a href="#hi-decades-card">By decade</a></li><li><a href="#hi-timeline-h">Timeline</a></li><li><a href="#hi-table-h">Table</a></li><li><a href="#hi-sources-h">Sources</a></li></ul>
+        <ul><li><a href="#hi-timeline-h">Timeline</a></li><li><a href="#hi-table-h">Table</a></li><li><a href="#hi-decades-card">By decade</a></li><li><a href="#hi-running-card">Running total</a></li><li><a href="#hi-sources-h">Sources</a></li></ul>
         <a class="ex-more" href="#history">View section <span aria-hidden="true">→</span></a>
       </article>
       <article class="ex-card">
@@ -274,15 +276,11 @@
     <h2 class="div-title" id="dh-history">Plant history</h2>
     <p class="div-lead">The story of every plant and unit: when it entered service, how old it is, how big it is, whether it is public or private, and where the money to build it came from, ordered from the oldest to the newest. All from public records.</p>
     </div></div>
-    <nav class="div-inside" aria-label="On this page"><span>On this page</span><a href="#hi-decades-card">By decade</a><a href="#hi-timeline-h">Timeline</a><a href="#hi-table-h">Table</a><a href="#hi-sources-h">Sources</a></nav>
   </header>
   <div class="gx-kpis hi-kpis" id="hi-kpis"></div>
-  <div class="gx-card" id="hi-decades-card" style="margin-bottom:var(--cds-gap-lg)">
-    <h3>Capacity by the decade it entered service</h3>
-    <p class="gx-note">Megawatts of plants and units still listed (retired units left out), by the decade they began commercial operation. <span class="hi-key"><i class="pub"></i>Public (PREPA)</span> <span class="hi-key"><i class="pri"></i>Private</span></p>
-    <div id="hi-decades" class="hi-decades"></div>
-  </div>
-
+  <nav class="sub-tabs" aria-label="Plant history sections"><a href="#history-timeline" data-sub="history-timeline" aria-current="true">Timeline</a><a href="#history-capacity" data-sub="history-capacity">Capacity</a></nav>
+  <div class="sub-panel" id="history-timeline">
+    <nav class="div-inside" aria-label="On this page"><span>On this page</span><a href="#hi-timeline-h">Timeline</a><a href="#hi-table-h">Table</a><a href="#hi-sources-h">Sources</a></nav>
   <h2 class="gx-sec" id="hi-timeline-h">Timeline</h2>
   <p class="gx-secnote">Every plant and unit in the order it entered service, with its age, size, who owns and runs it, and where the money to build it came from. Key moments in the history of Puerto Rico's power system are marked in between.</p>
   <div class="gx-controls hi-controls">
@@ -300,10 +298,35 @@
   <div class="gx-card"><div class="gx-tablewrap" style="max-height:none">
     <table class="gx-table" id="hi-table"><thead><tr><th>In service</th><th class="num">Age (years)</th><th>Plant</th><th>Unit</th><th class="num">MW</th><th>Type</th><th>Fuel</th><th>Ownership</th><th>Status</th><th class="num">Now (MW)</th></tr></thead><tbody></tbody></table>
   </div></div>
+  </div>
+  <div class="sub-panel" id="history-capacity" hidden>
+    <nav class="div-inside" aria-label="On this page"><span>On this page</span><a href="#hi-decades-card">By decade</a><a href="#hi-running-card">Running total</a><a href="#hi-avail-h">Year by year</a><a href="#hi-now-h">Today</a><a href="#hi-sources-h">Sources</a></nav>
+  <div class="gx-card" id="hi-decades-card" style="margin-bottom:var(--cds-gap-lg)">
+    <h3>Capacity by the decade it entered service</h3>
+    <p class="gx-note">Megawatts of plants and units still listed (retired units left out), by the decade they began commercial operation. Units out of service but not formally retired are included here; the running total below subtracts them. <span class="hi-key"><i class="pub"></i>Public (PREPA)</span> <span class="hi-key"><i class="pri"></i>Private</span></p>
+    <div id="hi-decades" class="hi-decades"></div>
+  </div>
+  <div class="gx-card" id="hi-running-card" style="margin-bottom:var(--cds-gap-lg)">
+    <h3>How capacity was built up, and what was lost</h3>
+    <p class="gx-note">Running total of megawatts. Each decade adds the plants that entered service and subtracts the ones that left and never came back. Open a decade to see which ones. <span class="hi-key"><i class="pub"></i>Public (PREPA)</span> <span class="hi-key"><i class="pri"></i>Private</span> <span class="hi-key"><i class="wait"></i>In the fleet today, but not running</span> <span class="hi-key"><i class="lost"></i>Left that decade</span> <span class="hi-key"><i class="tl"></i>Trend: what could really be used</span></p>
+    <div class="hi-run-head" aria-hidden="true"><span>Decade</span><span>In service when the decade ended</span><span>Added</span><span>Left</span><span>Available</span><span>Total MW</span></div>
+    <div id="hi-running" class="hi-running"></div>
+    <p class="gx-note hi-av-n"><b>Total MW</b> is what the plants were built to produce. <b>Available</b> is what could really be used. A dash means no published figure was found.</p>
+    <h4 class="hi-today-h" id="hi-avail-h">How much of the fleet could really be used, year by year</h4>
+    <p class="gx-note"><span class="hi-key"><i class="av"></i>Average for the period</span> <span class="hi-key"><i class="avday"></i>A single day or reading</span> <span class="hi-key"><i class="tr"></i>Trend</span> Empty years have no published figure that could be found.</p>
+    <div id="hi-avail"></div>
+    <div id="hi-avail-table"></div>
+    <p class="gx-note">Through 2013 these are PREPA's own yearly averages, in fiscal years that end on June 30; the megawatts are that percentage of its rated capacity. From 2022 they are LUMA's averages for the fossil fuel plants. The sources do not count exactly the same plants, so read the trend, not small differences. The trend line is a smoothed average of the figures shown; where years are missing it only bridges the gap.</p>
+    <h4 class="hi-today-h" id="hi-now-h">Where that leaves us today</h4>
+    <div id="hi-today" class="hi-decades"></div>
+    <div id="hi-waiting"></div>
+    <p class="gx-note" id="hi-running-note"></p>
+  </div>
+  </div>
 
   <h2 class="gx-sec" id="hi-sources-h">Sources and notes</h2>
   <div class="gx-card">
-    <p class="gx-note">Dates are when each unit began commercial operation, from the Energy Bureau's independent engineering reports, PREPA filings and other public records listed below. Ages are counted from that year. Status is as reported in those documents (mostly 2020–2023) and may have changed; the live column shows what each unit is doing now. Capacities are nameplate ratings, which older units often can no longer reach. The data lives in <code>data/unit_history.json</code> and can be corrected there.</p>
+    <p class="gx-note">Dates are when each unit began commercial operation, from the Energy Bureau's independent engineering reports, PREPA filings and other public records listed below. Ages are counted from that year. Status is as reported in those documents (mostly 2020–2026) and may have changed; the live column shows what each unit is doing now. Capacities are nameplate ratings, which older units often can no longer reach. The data lives in <code>data/unit_history.json</code> and can be corrected there.</p>
     <ol class="hi-sources" id="hi-sources"></ol>
   </div>
   </section>
@@ -888,7 +911,7 @@
 <script src="assets/tariff.js?v=20261124"></script>
 <script src="assets/adequacy.js?v=20261124"></script>
 <script src="assets/live.js?v=20261124"></script>
-<script src="assets/divisions.js?v=20261125f"></script>
-<script src="assets/history.js?v=20261125f"></script>
+<script src="assets/divisions.js?v=20261226i"></script>
+<script src="assets/history.js?v=20261226e"></script>
 </body>
 </html>
