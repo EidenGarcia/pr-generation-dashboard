@@ -1,6 +1,6 @@
 PUERTO RICO GENERATION - DAILY SUMMARY
 Date ............ Friday, January 1, 2027 (Puerto Rico time, UTC-4)
-Status .......... Complete (updated 2027-01-02 03:30 AST)
+Status .......... Complete (updated 2027-01-02 03:44 AST)
 Coverage ........ 23.8 h of feed checks (99 checks), 288 five-minute readings
 
 DEMAND (PREPA total generation at each check)
@@ -10,15 +10,15 @@ DEMAND (PREPA total generation at each check)
   PREPA peak .... 2,235 MW (as reported by PREPA)
 
 GENERATION (5-minute readings, dataGraph.js)
-  Maximum ....... 2,230.6 MW at 18:33
-  Minimum ....... 1,366.4 MW at 11:33
-  Average ....... 1,839 MW
-  Energy ........ 44,126 MWh
+  Maximum ....... 2,230.0 MW at 18:32
+  Minimum ....... 1,366.3 MW at 11:27
+  Average ....... 1,838 MW
+  Energy ........ 44,122 MWh
 
 FREQUENCY (5-minute readings)
   Maximum ....... 60.20 Hz
   Minimum ....... 59.90 Hz
-  Average ....... 60.011 Hz
+  Average ....... 60.005 Hz
   In Normal band  100.0 %   Excursions: 0
 
 FUEL USE (share of energy, time-weighted from unit outputs)
@@ -36,8 +36,8 @@ COST (dispatch cost: MW x each unit's reported cost)
   Average cost ............ $0.1529 per kWh
 
 RAMPS (change in generation over 60 minutes, 5-minute readings)
-  Max ramp up ... +213 MW/h at 16:28
-  Max ramp down . -151 MW/h at 09:08
+  Max ramp up ... +206 MW/h at 16:32
+  Max ramp down . -156 MW/h at 08:47
   Demand swing .. 858 MW (max minus min)
 
 UNIT EVENTS (units that went off or came on)
